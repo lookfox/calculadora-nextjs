@@ -16,10 +16,10 @@ Calculadora moderna desenvolvida com **Next.js (App Router)**, **React** e **Tai
 - Tailwind CSS
 
 ## 🚀 Demo
-👉 **[Link da demo](https://SEU-LINK.vercel.app)**
+👉 **[Link da demo](https://calculadora-nextjs.vercel.app/)**
 
 ## 📦 Código-fonte
-👉 **[GitHub](https://github.com/SEU-USUARIO/SEU-REPO)**
+👉 **[GitHub](https://github.com/lookfox/calculadora-nextjs**
 
 ---
 
